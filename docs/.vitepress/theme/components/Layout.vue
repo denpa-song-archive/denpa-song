@@ -33,14 +33,14 @@
         <div class="WindowTitle">
           電波人！-dempanchu☆-
         </div>
-        <img src="/assets/mascots/denpa.png" alt="Denpa song mascot" class="MascotImage" />
+        <img src="/denpa-song/assets/mascots/denpa.png" alt="Denpa song mascot" class="MascotImage" />
       </div>
 
       <div class="MascotSidebar">
         <div class="WindowTitle">
           umauma
         </div>
-        <img src="/assets/misc/umauma.gif" alt="umauma" class="MascotImage" />
+        <img src="/denpa-song/assets/misc/umauma.gif" alt="umauma" class="MascotImage" />
       </div>
     </template>
 
@@ -52,11 +52,11 @@
 <script setup>
 
 const banners = [
-  { img: '/assets/banners/banner.png', link: 'https://denpa-song-archive.github.io/denpa-song/about/' },
-  { img: '/assets/banners/denpanosekai.jpg', link: 'https://web.archive.org/web/20170803110634/http://www.denpanosekai.com/' },
-  { img: '/assets/banners/akibablog.webp', link: 'https://akibablog.blog.jp/' },
-  { img: '/assets/banners/loli-aishiteiru.png', link: 'https://loli.aishitei.ru/' },
-  { img: '/assets/banners/bannerdjt.gif', link: 'https://animecards.site/discord' },
+  { img: '/denpa-song/assets/banners/banner.png', link: 'https://denpa-song-archive.github.io/denpa-song/about/' },
+  { img: '/denpa-song/assets/banners/denpanosekai.jpg', link: 'https://web.archive.org/web/20170803110634/http://www.denpanosekai.com/' },
+  { img: '/denpa-song/assets/banners/akibablog.webp', link: 'https://akibablog.blog.jp/' },
+  { img: '/denpa-song/assets/banners/loli-aishiteiru.png', link: 'https://loli.aishitei.ru/' },
+  { img: '/denpa-song/assets/banners/bannerdjt.gif', link: 'https://animecards.site/discord' },
 ]
 
 import DefaultTheme from 'vitepress/theme'

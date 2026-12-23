@@ -335,10 +335,10 @@ onMounted(() => {
   videos.scroll = scroll.value
 
   const sources = {
-    idle: '/assets/sprites/idle.webm',
-    hover: '/assets/sprites/hover.webm',
-    click: '/assets/sprites/click.webm',
-    scroll: '/assets/sprites/scroll.webm'
+    idle: '/denpa-song/assets/sprites/idle.webm',
+    hover: '/denpa-song/assets/sprites/hover.webm',
+    click: '/denpa-song/assets/sprites/click.webm',
+    scroll: '/denpa-song/assets/sprites/scroll.webm'
   }
 
   for (const key in videos) {
@@ -536,7 +536,7 @@ onBeforeUnmount(() => {
 .bedroom-bg {
   width: 100%;
   height: 128%;
-  background: url('/assets/sprites/bedroom.webp') no-repeat center;
+  background: url('/denpa-song/assets/sprites/bedroom.webp') no-repeat center;
   background-size: cover;
   pointer-events: none;
   background-position: -65px -35px;
