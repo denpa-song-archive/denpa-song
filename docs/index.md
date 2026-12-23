@@ -5,7 +5,7 @@ description: "Denpa Song Archive to please the heart of otaku!"
 ---
 
 <div class="site-title">
-  <a href="https://github.com/denpa-song-archive/denpa-song" target="_blank" rel="noopener noreferrer">denpa.aishitei.ru</a>
+  <a href="https://github.com/denpa-song-archive/denpa-song" target="_blank" rel="noopener noreferrer">denpa song archive</a>
 </div>
 
 <div class="home-header">

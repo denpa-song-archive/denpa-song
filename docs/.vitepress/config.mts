@@ -15,10 +15,10 @@ export default defineConfig({
     ['meta', { name: 'google-site-verification', content: '3JRpQeAUujxZ0cO-7Tjqan1udYrgepMLMw5LQnnLXiU' }],
     ['meta', { property: 'og:title', content: 'Denpa Song Archive' }],
     ['meta', { property: 'og:description', content: 'Denpa Song Archive to please the heart of otaku!' }],
-    ['meta', { property: 'og:url', content: 'https://denpa.aishitei.ru/' }],
+    ['meta', { property: 'og:url', content: 'https://denpa-song-archive.github.io/denpa-song/' }],
     ['meta', { property: 'og:type', content: 'website' }],
     ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
-    ['meta', { name: 'twitter:image', content: 'https://denpa.aishitei.ru/assets/banners/banner.png' }],
+    ['meta', { name: 'twitter:image', content: 'https://denpa-song-archive.github.io/denpa-song/assets/banners/banner.png' }],
   ],
   sitemap: {
     hostname: 'https://denpa.aishitei.ru'

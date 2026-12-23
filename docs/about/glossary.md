@@ -732,7 +732,7 @@
 
 <div class="term-card">
   <span class="term-main">オタクはすでに死んでいる</span>
-  <div class="term-details">
+  <div class="term-details">-
     <span class="term-title">Otaku wa sudeni shindeiru</span>
     <span class="term-subtitle">Otaku Are Already Dead</span>
     <span class="term-description">A 2008 book by Toshio Okada that declares the original otaku culture dead and gone; Okada divides otaku history into three generations: (1) "otaku aristocrats" from the late 70s/early 80s who proselytized their lifestyle and adapted early; (2) "otaku elite" from the late 80s through the 90s who scorned outsiders & recruited the like-minded; (3) "moé-otaku" of the 2000s who are passive isolated burned out weak consumers obsessed with cute characters instead of ideas; Okada basically argues that the original otaku were "individuals who chose to pursue childish hobbies as a way to intellectually and emotionally isolate themselves from society" which marks a rebellion against social pressure whereas modern otaku are just consumers who retreat into virtual worlds, lacking passion or community spirit; this image is specifically describing the 2000s but can also be reflected in the following decades where database consumption & aesthetics become the foundation of western fandoms who barely immerse with the material and have little to no understanding of the core materials of otaku (sub-)culture and its historical relevance; the book caused debate as younger fans accused okada of nostalgia and not understanding how early otaku saw themselves vs what the culture became</span>
