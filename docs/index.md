@@ -20,7 +20,7 @@ description: "Denpa Song Archive to please the heart of otaku!"
 
 <div class="introduction-list">
 
-  <a href="/about/" class="introduction-item">
+  <a href="/denpa-song/about/" class="introduction-item">
     <div class="introduction-item-header">
       <span class="i-lucide:badge-info"></span>
       <h3>About</h3>
@@ -29,7 +29,7 @@ description: "Denpa Song Archive to please the heart of otaku!"
     </div>
   </a>
 
-  <a href="/reference/" class="introduction-item">
+  <a href="/denpa-song/reference/" class="introduction-item">
     <div class="introduction-item-header">
       <span class="i-lucide:book-open"></span>
       <h3>Reference</h3>
@@ -38,7 +38,7 @@ description: "Denpa Song Archive to please the heart of otaku!"
     </div>
   </a>
 
-  <a href="/media/" class="introduction-item">
+  <a href="/denpa-song/media/" class="introduction-item">
     <div class="introduction-item-header">
       <span class="i-lucide:headphones"></span>
       <h3>Media</h3>
@@ -47,7 +47,7 @@ description: "Denpa Song Archive to please the heart of otaku!"
     </div>
   </a>
 
-  <a href="/bodies/" class="introduction-item">
+  <a href="/denpa-song/bodies/" class="introduction-item">
     <div class="introduction-item-header">
       <span class="i-lucide:user"></span>
       <h3>Bodies</h3>
@@ -56,7 +56,7 @@ description: "Denpa Song Archive to please the heart of otaku!"
     </div>
   </a>
 
-  <a href="/misc/" class="introduction-item">
+  <a href="/denpa-song/misc/" class="introduction-item">
     <div class="introduction-item-header">
       <span class="i-lucide:beer"></span>
       <h3>Misc</h3>
