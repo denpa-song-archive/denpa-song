@@ -33,14 +33,14 @@
         <div class="WindowTitle">
           電波人！-dempanchu☆-
         </div>
-        <img src="/denpa-song/assets/mascots/denpa.png" alt="Denpa song mascot" class="MascotImage" />
+        <img src="/assets/mascots/denpa.png" alt="Denpa song mascot" class="MascotImage" />
       </div>
 
       <div class="MascotSidebar">
         <div class="WindowTitle">
           umauma
         </div>
-        <img src="/denpa-song/assets/misc/umauma.gif" alt="umauma" class="MascotImage" />
+        <img src="/assets/misc/umauma.gif" alt="umauma" class="MascotImage" />
       </div>
     </template>
 
