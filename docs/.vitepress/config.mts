@@ -21,9 +21,9 @@ export default defineConfig({
     ['meta', { name: 'twitter:image', content: 'https://denpa-song-archive.github.io/denpa-song/assets/banners/banner.png' }],
   ],
   sitemap: {
-    hostname: 'https://denpa.aishitei.ru'
+    hostname: 'https://denpa-song-archive.github.io/denpa-song/'
   },
-  base: "/",
+  base: "/denpa-song/",
   cleanUrls: true,
   title: "denpa song",
   description: "resources",
