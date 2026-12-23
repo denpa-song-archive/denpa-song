@@ -1,8 +1,7 @@
 <div align="center">
-<img src="https://denpa.aishitei.ru/assets/misc/icon_new.png" alt="Denpa Song Archive Icon" width="200"/>
 
 # 電波ソング・アーカイブ · Denpa Song Archive
-  
+
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/CC%20BY--SA%204.0-4f2d38?style=for-the-badge&logo=creativecommons&logoColor=white)](https://creativecommons.org/licenses/by-sa/4.0/)
 [![npm](https://img.shields.io/badge/npm-4f2d38?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-4f2d38?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
