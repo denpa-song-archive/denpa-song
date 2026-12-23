@@ -55,7 +55,6 @@ const banners = [
   { img: '/denpa-song/assets/banners/banner.png', link: 'https://denpa-song-archive.github.io/denpa-song/about/' },
   { img: '/denpa-song/assets/banners/denpanosekai.jpg', link: 'https://web.archive.org/web/20170803110634/http://www.denpanosekai.com/' },
   { img: '/denpa-song/assets/banners/akibablog.webp', link: 'https://akibablog.blog.jp/' },
-  { img: '/denpa-song/assets/banners/loli-aishiteiru.png', link: 'https://loli.aishitei.ru/' },
   { img: '/denpa-song/assets/banners/bannerdjt.gif', link: 'https://animecards.site/discord' },
 ]
 
