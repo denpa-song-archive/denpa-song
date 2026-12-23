@@ -1,7 +1,7 @@
 <PageBanner
   title="Timeline"
   subtitle="View the development of denpa song! (ft. しっぽ)"
-  image="/assets/banners_page/timeline.png"
+  image="/denpa-song/assets/banners_page/timeline.png"
 />
 
 <Collapsible title="Work in progress" :defaultOpen="true">
@@ -11,13 +11,13 @@ to understand context, we must look at the environment; denpa-song went through 
 - the following can be said in summary:
   - 1960s-1980s [ RISE OF IDOL KAYO | RISE OF DOUJIN | BISHOUJO BOOM ]
   - v
-  - 1990s [ RISE OF J-POP | VN BOOM | AKIHABARA OTAKU TAKEOVER ] 
+  - 1990s [ RISE OF J-POP | VN BOOM | AKIHABARA OTAKU TAKEOVER ]
   - v
-  - 2000s [ BBS CULTURE (2ch) | NICO NICO DOUGA (UTAITE) | VOCALOID ] 
+  - 2000s [ BBS CULTURE (2ch) | NICO NICO DOUGA (UTAITE) | VOCALOID ]
   - v
   - 2010s-2020s [ DENPA EXPOSURE OVERSEAS (4chan /jp/) | RHYTHM GAMES | VTUBER INDUSTRY | "CUTECORE" ]
 
-please remember the following quote: 
+please remember the following quote:
 
 "in japan the mainstream culture is always what's been adopted from foreign cultures. subculture is where real japanese culture lies."
 
@@ -26,12 +26,14 @@ please remember the following quote:
 ---
 
 1940s-1950s:
+
 - post-war akahon manga aimed at children, paving the way for modern manga to come thanks to creators like Osamu Tezuka who is most notably known for his works 'New Treasure Island' and later 'Astro Boy'; marking the boom of the manga industry
 - american occupation had a huge impact on the cartooning industry at the time
 
 ---
 
 1960s:
+
 - 1960s (and the 70s) marked protests by university students and lower-class migrant workers in urban areas against Vietnam War and American imperialism (youth radicalism)
 - the meeting "Animation Association of Three" (アニメーション三人の会) was founded by manga artist and filmmaker Kuri Youji alongside Yanagihara Ryouhei & Manabe Hiroshi; paving the way for japanese animation to come in the 70s
 - initial television anime boom in the 1960s
@@ -42,6 +44,7 @@ please remember the following quote:
 ---
 
 1970s:
+
 - cheap and portable offset printing and photocopying facilities rapidly became available to the public
   - paved the way for doujinka and their doujinshi
 - growth of the commercial manga industry slowly in the 1970s, and then rapidly during the 1980s
@@ -50,7 +53,7 @@ please remember the following quote:
 - radicals would shift towards manga and anime as a form of self-expression after the student movements had failed
 - large publishing companies ceased to systematically produce radical and stylistically innovatory manga series around 1972 because they no longer matched sufficiently closely the changed interests of their mass audiences
 - Space Battleship Yamato started airing in 1974; this marks a period where sci-fi, the space race & technological innovation were thriving
-- the 'Japanese Manga Convention' (日本漫画大会) was first held on 1972 however tensions  arose in 1974 during its third iteration after it received criticism regarding the guidelines & management of the convention and it would eventually fade away in 1981 at its 10th and last iteration; the famous Comiket was formed in response to these tensions
+- the 'Japanese Manga Convention' (日本漫画大会) was first held on 1972 however tensions arose in 1974 during its third iteration after it received criticism regarding the guidelines & management of the convention and it would eventually fade away in 1981 at its 10th and last iteration; the famous Comiket was formed in response to these tensions
 - 1975 marked the establishment of the 'Manga Research Club' (漫画研究会) in numerous universities
   - this marked a shift where otaku began to prioritize introspection and self-discovery over political engagement; an antithesis to the political activism
 - in the mid 1970s a group of female shoujo manga artists producing high quality manga emerged called the 'The Magnificent 49ers' or also '1949 Group' or 'Year 24 Group' ('nijuyon-nen gumi' / '24年組')
@@ -69,14 +72,15 @@ please remember the following quote:
 ---
 
 1980s:
+
 - japanese bubble economy emerged in 1980s
 - lolicon/bishoujo boom took place in the early 80s
 - video game boom in the 80s (Space Invaders, Pac Man, Donkey Kong, Mario Bros, ...)
 - the anime market was booming as studios had funding; miyazaki hayao would co-found studio ghibli in 1985
 - parody series became popular among doujin audience in the early 80s
 - Nanako SOS by Hideo Azuma starting in April 1980
-- moe elements gradually appeared as early as the 80s but would start to peak in the 2000s; 
-   - followed by a smaller lolicon boom
+- moe elements gradually appeared as early as the 80s but would start to peak in the 2000s;
+  - followed by a smaller lolicon boom
 - rise of japanese BBS (bulletin board system) in the early 1980s
 - PC-8800 series ("Lolita: Yakyuuken", "100円ディスク", ..)
 - Fujitsu FM-7
@@ -86,8 +90,8 @@ please remember the following quote:
   - selling hardware while simultaneously purchasing used software from enthusiasts and reselling it under their own store brands
   - rise to the business model characteristic of early computer shops
 - bishoujo magazine Lemon People starting in February 1982
-(- Magical Princess Minky Momo (anime series, 1982))
-(- Creamy Mami, the Magic Angel (anime series, 1983))
+  (- Magical Princess Minky Momo (anime series, 1982))
+  (- Creamy Mami, the Magic Angel (anime series, 1983))
 - Fukagawa Street Murders (深川通り魔殺人事件) had occured
 - Musical Instrument Digital Interface (MIDI) protocol introduced in 1983
 - slang 'Otaku' was spotted (though not coined) in "『おたく』の研究" (Otaku Research) in the pages of the bishoujo magazine Manga Burikko in 1983 by Akio Nakamori and thus set the naming convention; prior to that, the social demographic would refer to this folk as mania ("maniacs"), otaku-zoku, nekura-zoku ("the gloomy tribe") & even byōki (a play on the word "sick")
@@ -109,6 +113,7 @@ please remember the following quote:
 ---
 
 1990s:
+
 - lost decades kicking in starting in the early 1990s as the asset price bubble bursted
 - household electronics stores were going bankrupt, and stores began to shift away from consumer electronics to personal computers alongside relocating from akihabara to the suburbs or other chain stores such as 'Yodobashi Camera', 'Sakuraya' & 'Bic Camera' around Shinjuku, Shibuya & Ikebukuro
   - therefore mainstream culture would fade away from this town and otaku-loathing women would gradually shift away too; families would stop coming; specialists & hobbyists remained; usually young males interested in computers, anime & games
@@ -116,8 +121,8 @@ please remember the following quote:
 - katakana otaku (オタク) emerged roughly after tsutumo miyazaki incident that replaced the hiragana otaku (おたく)
 - anime figurines began to take off in the 90s though anime-related figures such as garage kits in the 80s and shokugan in the 60s existed prior to bishoujo figurines
 - the "Seinen Comics" mark (an 18+ sticker) was adopted in january 1991 to properly mark manga featuring adult content within the manga industry and all genitals were required to be blurred out
-  - those obscenity/waisetsu inspections expanded onto doujinshi 
-- in february 1991 police arrested the managers of five specialist manga book shops (including the manager & 2 staff at 'Shosen Book Mark', the manager of 'Comic Takaoka' & the manager of 'Manga no Mori Shinjuku') 
+  - those obscenity/waisetsu inspections expanded onto doujinshi
+- in february 1991 police arrested the managers of five specialist manga book shops (including the manager & 2 staff at 'Shosen Book Mark', the manager of 'Comic Takaoka' & the manager of 'Manga no Mori Shinjuku')
   - two more managers were arrested in march alongside sixty seven more taken into custody for questioning#
 - in march, the Chiba Police went to question organizers of comiket after having been informed that there were obscene materials
   - Makuhari Messe refused to host Comiket in August 1991 (they have hosted Comiket in the previous year) however the organizers of comiket managed to convince the harumi fairgrounds to host the event under the condition that all content must be screened, mosaics imposed & obscene works censored before authorities would get involved
@@ -155,10 +160,11 @@ please remember the following quote:
 - in 1999, Japan ruled out the "Act on Punishment of Acts Relating to Child Prostitution and Child Pornography, and the Protection of Children" which was Japan's first dedicated child pornography law which criminalized the production, distribution, prostitution, sale, import & export of child pornography. the possession was also criminalized BUT only if it were for the purpose of distribution; simple possession for one's own consumption (personal use) was not yet illegal
   - prior to this new law, there was no dedicated child pornography law and japan primarily relied on Article 175 of the Japanese Penal Code which was also known as the obscenity law or more specifically 'Waisetsu Butsu Hanpu To' where obscenity translates to 'waisetsu'
   - under this new law, lolicon remained legal as this act was to target material involving real child victims
-  
+
 ---
 
 2000s:
+
 - early-mid 2000s saw maid cafés across akihabara and elsewhere as the maid boom was in full swing, and the first permanent maid café emerged in 2001 in akihabara
 - OS-tan as a branch of moe anthropomorphism in the 2000s to accommodate depiction operating systems as moe characters
 - Ukagaka emerged alongside OS-tan
@@ -197,17 +203,19 @@ please remember the following quote:
     - a similar threat, moreso a bomb threat, was announced on 2ch for the summer Comiket in 2008 though the culprit was arrested upon entry
 - オタクはすでに死んでいる (Otaku wa sudeni shindeiru) released in 2008 by Toshio Okada & it roughly translates to 'You Otaku Are Already Dead'; a manifesto examining the development of otaku & criticizing the modern otaku at that
 - Dokomi took place for the first time in 2009, initially with ~1800 visitors; at the time, Japan Expo in France was still the largest event devoted to anime, manga & otaku culture in europe (just for comparison; in 2026, dokomi has reached ~230000 visitors and has topped off Japan Expo around post-covid)
+
 ---
 
 2010s:
+
 - 'Cool Japan' initiative was launched in the 2010s to turn the spot into a tourist destination for pop culture but the initiative was proposed at least a decade prior
-- the ASMR format gradually emerged in the 2010s and is also found among the otaku/vtuber community prior to the establishment of the vtuber industry 
+- the ASMR format gradually emerged in the 2010s and is also found among the otaku/vtuber community prior to the establishment of the vtuber industry
 - Gamergate occured in 2014 and shaped the landscape of social media & culture across the internet
 - in 2014, the "Act on Punishment of Acts Relating to Child Prostitution and Child Pornography, and the Protection of Children" saw yet another revision but this time it was a major one
-  - simple "voluntary possession" combined with the "purpose of satisfying one's own sexual curiosity" now became illegal 
+  - simple "voluntary possession" combined with the "purpose of satisfying one's own sexual curiosity" now became illegal
   - the maximum penalty is up to one year imprisonment or a fine of up to one million yen
   - the previous "a pose of a child that arouses sexual desire" category has been revised to narrow down and clarify the sexual body parts:
-     - genital organs, surrounding areas, buttocks or breasts to be exhibited or emphasized in a sexually arousing manner
+    - genital organs, surrounding areas, buttocks or breasts to be exhibited or emphasized in a sexually arousing manner
   - production of child pornography by secretly photographing or recording a child without their knowledge was also criminalized
   - it was renamed to "Act on Regulation and Punishment of Acts Relating to Child Prostitution and Child Pornography, and the Protection of Children"
   - lolicon continues to remain legal

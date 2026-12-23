@@ -1,7 +1,7 @@
 <PageBanner
   title="Units"
   subtitle="View units! (ft. なんかやばそうな女子中高生)"
-  image="/assets/banners_page/units.png"
+  image="/denpa-song/assets/banners_page/units.png"
 />
 
 <Collapsible title="To explain the listings" :defaultOpen="true">

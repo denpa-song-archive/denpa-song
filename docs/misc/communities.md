@@ -1,7 +1,7 @@
 <PageBanner
   title="Communities"
   subtitle="Run into denpa song communities! (ft. こっくりちゃん)"
-  image="/assets/banners_page/communities.png"
+  image="/denpa-song/assets/banners_page/communities.png"
 />
 
 ---

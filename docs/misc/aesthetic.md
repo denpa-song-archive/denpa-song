@@ -1,7 +1,7 @@
 <PageBanner
   title="Aesthetic"
   subtitle="Figure out how to visually pinpoint denpa song! (ft. チョコレート)"
-  image="/assets/banners_page/aesthetic.png"
+  image="/denpa-song/assets/banners_page/aesthetic.png"
 />
 
 ---
@@ -90,7 +90,6 @@
     <p class="album-title">FICE - 接吻～らぶらぶちゅ～ / 出動！～待ってて☆ＢＡＢＹ～ (2005)</p>
   </div>
 
-  
   <div class="album-card">
     <img src="https://cdn.sonemic.net/i/600/s/043572e65e899497da2f4bfee23560fd/13387401/%E8%99%B9%E5%8E%9F%E3%81%84%E3%82%93%E3%81%8F-%E9%BB%92%E5%A8%81%E3%81%99%E3%81%BF-and-%E7%99%BD%E9%B3%A5%E3%81%82%E3%82%8A%E3%81%99-%E9%AD%94%E6%B3%95%E5%B0%91%E5%A5%B3%E3%83%9E%E3%82%B8%E3%82%AB%E3%83%AB%E3%81%9F%E3%82%93-Cover-Art.jpg" alt="test">
     <p class="album-title">Various Artists - Mahou Shoujo Magical Tan! (2007)</p>

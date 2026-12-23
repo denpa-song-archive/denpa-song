@@ -1,7 +1,7 @@
 <PageBanner
   title="Projects"
   subtitle="View a list of denpa song projects! (ft. カレー)"
-  image="/assets/banners_page/reference_media.png"
+  image="/denpa-song/assets/banners_page/reference_media.png"
 />
 
 ---

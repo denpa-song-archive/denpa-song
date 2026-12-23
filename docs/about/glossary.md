@@ -1,7 +1,7 @@
 <PageBanner
   title="Glossary"
   subtitle="Discover vocabulary! (ft. 死神)"
-  image="/assets/banners_page/glossary.png"
+  image="/denpa-song/assets/banners_page/glossary.png"
 />
 
 ---

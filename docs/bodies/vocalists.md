@@ -1,7 +1,7 @@
 <PageBanner
   title="Vocalists"
   subtitle="View vocalists! (ft. 女子中高生)"
-  image="/assets/banners_page/vocalists.png"
+  image="/denpa-song/assets/banners_page/vocalists.png"
 />
 
 <Collapsible title="To explain the listings" :defaultOpen="true">

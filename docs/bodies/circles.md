@@ -1,7 +1,7 @@
 <PageBanner
   title="Circles"
   subtitle="View circles! (ft. みかん)"
-  image="/assets/banners_page/circles.png"
+  image="/denpa-song/assets/banners_page/circles.png"
 />
 
 <Collapsible title="To explain the listings" :defaultOpen="true">

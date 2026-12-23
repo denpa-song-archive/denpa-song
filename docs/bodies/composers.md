@@ -1,7 +1,7 @@
 <PageBanner
   title="Composers"
   subtitle="View composers! (ft. 猫の水森君の表情集)"
-  image="/assets/banners_page/composers.png"
+  image="/denpa-song/assets/banners_page/composers.png"
 />
 
 ---

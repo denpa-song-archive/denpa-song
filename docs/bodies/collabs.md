@@ -1,7 +1,7 @@
 <PageBanner
   title="Collabs"
   subtitle="View collabs! (ft. ガシャポンのカプセルトイ)"
-  image="/assets/banners_page/collabs.png"
+  image="/denpa-song/assets/banners_page/collabs.png"
 />
 
 <Collapsible title="To explain the listings" :defaultOpen="true">

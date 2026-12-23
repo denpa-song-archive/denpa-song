@@ -1,7 +1,7 @@
 <PageBanner
   title="Other"
   subtitle="View other bodies! (ft. 車)"
-  image="/assets/banners_page/other.png"
+  image="/denpa-song/assets/banners_page/other.png"
 />
 
 <Collapsible title="To explain the listings" :defaultOpen="true">
@@ -12,8 +12,8 @@
 
 ---
 
-| Group | Members | Parent |
-|-|-|-|
-| [fripSide NAO project!](https://fripside.net/contents/660785){.primary} | [fripSide](https://fripside.net/contents/660785){.primary}, [NAO](https://fripside.net/contents/660785){.primary} | Warner Music Japan |
-| [I've Sound](https://ive-sound.jp/){.primary} | [KOTOKO](https://www.ivesound.in/artists/kotoko){.secondary}, [Takase Kazuya](https://ive-sound.jp/biography/?artist_id=1){.primary}, [C.G Mix](https://ive-sound.jp/biography/?artist_id=2){.primary}, [...] | Fuctory Records (Visual Art's) |
-| [MOSAIC.TUNE](https://www.akibapop.com/heartsnative3/){.primary} | [ika](https://www.akibapop.com/heartsnative3/){.primary} | [Sham.Studio](https://www.akibapop.com/heartsnative3/){.primary} |
+| Group                                                                   | Members                                                                                                                                                                                                       | Parent                                                           |
+| ----------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------- |
+| [fripSide NAO project!](https://fripside.net/contents/660785){.primary} | [fripSide](https://fripside.net/contents/660785){.primary}, [NAO](https://fripside.net/contents/660785){.primary}                                                                                             | Warner Music Japan                                               |
+| [I've Sound](https://ive-sound.jp/){.primary}                           | [KOTOKO](https://www.ivesound.in/artists/kotoko){.secondary}, [Takase Kazuya](https://ive-sound.jp/biography/?artist_id=1){.primary}, [C.G Mix](https://ive-sound.jp/biography/?artist_id=2){.primary}, [...] | Fuctory Records (Visual Art's)                                   |
+| [MOSAIC.TUNE](https://www.akibapop.com/heartsnative3/){.primary}        | [ika](https://www.akibapop.com/heartsnative3/){.primary}                                                                                                                                                      | [Sham.Studio](https://www.akibapop.com/heartsnative3/){.primary} |
